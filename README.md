@@ -32,3 +32,6 @@ https://www.loom.com/share/e1a08a0326e64d3aba280c915352aed3
 
 ## Peer-graded Assignment: Show What You Know: Write and Explain A Program Nov 29
 https://www.loom.com/share/c7a7791d667a4d5c8fce396707d4aa3e
+
+## Peer-graded Assignment: Show What You Know: Write and Explain A Program Dec 6
+https://www.loom.com/share/cc67054425534ed081f65d3470f5c6a0 
